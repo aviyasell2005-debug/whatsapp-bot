@@ -1,0 +1,14 @@
+2026/05/27-08:47:45.272 1fce43 Reusing MANIFEST /Users/aviyaazulay/whatsapp-bot/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/27-08:47:45.273 1fce43 Recovering log #34
+2026/05/27-08:47:45.303 1fce43 Reusing old log /Users/aviyaazulay/whatsapp-bot/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000034.log 
+2026/05/27-08:47:49.697 1fce43 Level-0 table #40: started
+2026/05/27-08:47:49.711 1fce43 Level-0 table #40: 1065906 bytes OK
+2026/05/27-08:47:49.713 1fce43 Delete type=0 #34
+2026/05/27-08:47:50.137 1fce41 Compacting 1@1 + 2@2 files
+2026/05/27-08:47:50.202 1fce41 Generated table #41@1: 56480 keys, 2220149 bytes
+2026/05/27-08:47:50.210 1fce41 Generated table #42@1: 8150 keys, 420926 bytes
+2026/05/27-08:47:50.210 1fce41 Compacted 1@1 + 2@2 files => 2641075 bytes
+2026/05/27-08:47:50.214 1fce41 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/05/27-08:47:50.214 1fce41 Delete type=2 #37
+2026/05/27-08:47:50.214 1fce41 Delete type=2 #36
+2026/05/27-08:47:50.214 1fce41 Delete type=2 #40
